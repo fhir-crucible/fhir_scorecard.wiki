@@ -1,4 +1,4 @@
-This `OperationDefinition` is **DRAFT**.
+This STU3 `OperationDefinition` is **DRAFT**.
 
 ```json
 {
